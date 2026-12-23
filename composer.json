@@ -1,0 +1,33 @@
+{
+  "name": "nexmail/nexmail",
+  "description": "The nexmail API for PHP",
+  "keywords": [
+    "nexmail",
+    "email",
+    "push",
+    "api"
+  ],
+  "license": "MIT",
+  "homepage": "https://nexmail.ai",
+  "require": {
+    "php": "^8.1",
+    "ext-json": "*",
+    "psr/http-client": "^1.0",
+    "psr/http-client-implementation": "^1.0",
+    "psr/http-factory": "^1.0",
+    "psr/http-factory-implementation": "^1.0",
+    "psr/http-message": "^1.1 || ^2.0",
+    "php-http/discovery": "^1.0",
+    "php-http/multipart-stream-builder": "^1.0"
+  },
+  "config": {
+    "allow-plugins": {
+      "php-http/discovery": true
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "Nexmail\\": "src/"
+    }
+  }
+}
